@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Style Finder</title>
+
+    <!-- Favicon to Prevent 404 Errors -->
+    <link rel="icon" href="{{ url_for('static', filename='images/favicon.ico') }}">
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- Link JavaScript -->
+    <script defer src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>Swift Style Finder</h1>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search for fashion items...">
+        <button id="search-btn">🔍 Search</button>
+    </div>
+
+    <!-- Categories Section -->
+    <h2>Shop by Category</h2>
+    <div class="categories">
+        <div class="category category-button" data-category="Dresses">
+            <img src="{{ url_for('static', filename='images/dress1.jpg') }}" alt="Dresses">
+            <p>Dresses</p>
+        </div>
+        <div class="category category-button" data-category="Footwear">
+            <img src="{{ url_for('static', filename='images/footwear.jpg') }}" alt="Footwear">
+            <p>Footwear</p>
+        </div>
+        <div class="category category-button" data-category="Accessories">
+            <img src="{{ url_for('static', filename='images/accessories.jpg') }}" alt="Accessories">
+            <p>Accessories</p>
+        </div>
+    </div>
+
+    <!-- Product Section -->
+    <h2>Trending Styles</h2>
+    <div class="product-grid" id="product-list"></div>
+
+    <!-- Cart & Wishlist Section -->
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+
+</body>
+</html>

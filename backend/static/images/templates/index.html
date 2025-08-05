@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Style Finder</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <!-- Link JavaScript -->
+    <script defer src="/static/js/script.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Swift Style Finder</div>
+        <nav>
+            <ul>
+                <li><a href="#">Dresses</a></li>
+                <li><a href="#">Footwear</a></li>
+                <li><a href="#">Accessories</a></li>
+            </ul>
+        </nav>
+        <div class="icons">
+            <img src="/static/images/wishlist-icon.png" alt="Wishlist">
+            <img src="/static/images/cart-icon.png" alt="Cart" id="cart-count">
+        </div>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search for outfits...">
+        <button id="image-search"><img src="/static/images/camera-icon.png" alt="Image Search"></button>
+        <button id="voice-search"><img src="/static/images/mic-icon.png" alt="Voice Search"></button>
+    </div>
+
+    <!-- Categories Section -->
+    <h2>Shop by Category</h2>
+    <div class="categories">
+        <div class="category"><img src="/static/images/dresses.jpg" alt="Dresses"><p>Dresses</p></div>
+        <div class="category"><img src="/static/images/footwear.jpg" alt="Footwear"><p>Footwear</p></div>
+        <div class="category"><img src="/static/images/accessories.jpg" alt="Accessories"><p>Accessories</p></div>
+    </div>
+
+    <!-- Featured Products -->
+    <h2>Trending Styles</h2>
+    <div class="product-grid" id="product-list"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+id,category,name,brand,price,image_url,description,availability
+101,Dress,Red Evening Gown,Zara,129.99,static/images/dress1.jpg,Elegant red gown perfect for evening parties,In Stock
+102,Dress,Floral Summer Dress,H&M,59.99,static/images/dress2.jpg,Lightweight floral dress ideal for summer,In Stock
+103,Dress,Black Bodycon Dress,Forever 21,79.99,static/images/dress3.jpg,Sleek black bodycon dress for formal occasions,In Stock
+201,Footwear,White Sneakers,Nike,89.99,static/images/shoes1.jpg,Classic white sneakers with cushioned sole,In Stock
+202,Footwear,Black Heels,Steve Madden,109.99,static/images/shoes2.jpg,Stylish black high heels for parties,In Stock
+203,Footwear,Leather Loafers,Gucci,199.99,static/images/shoes3.jpg,Premium leather loafers for a sophisticated look,Out of Stock
+301,Accessories,Gold Pendant Necklace,Tiffany & Co.,299.99,static/images/accessory1.jpg,18K gold pendant with a diamond,In Stock
+302,Accessories,Designer Sunglasses,Ray-Ban,159.99,static/images/accessory2.jpg,UV-protected stylish sunglasses,In Stock
+303,Accessories,Leather Handbag,Michael Kors,249.99,static/images/accessory3.jpg,Spacious and trendy leather handbag,In Stock
